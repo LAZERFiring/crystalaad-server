@@ -1,4 +1,4 @@
-package com.bytedance.douyinclouddemo.model;
+package com.bytedance.douyincloud.model;
 
 public class User {
 

@@ -1,7 +1,7 @@
-package com.bytedance.douyinclouddemo.service.impl;
+package com.bytedance.douyincloud.service.impl;
 
-import com.bytedance.douyinclouddemo.model.User;
-import com.bytedance.douyinclouddemo.service.HelloService;
+import com.bytedance.douyincloud.model.User;
+import com.bytedance.douyincloud.service.HelloService;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.data.mongodb.core.MongoTemplate;
 import org.springframework.data.mongodb.core.query.Criteria;

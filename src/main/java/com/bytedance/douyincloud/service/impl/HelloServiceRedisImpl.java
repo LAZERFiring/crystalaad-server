@@ -1,6 +1,6 @@
-package com.bytedance.douyinclouddemo.service.impl;
+package com.bytedance.douyincloud.service.impl;
 
-import com.bytedance.douyinclouddemo.service.HelloService;
+import com.bytedance.douyincloud.service.HelloService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.data.redis.core.StringRedisTemplate;

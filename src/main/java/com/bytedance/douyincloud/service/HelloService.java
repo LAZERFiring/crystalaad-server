@@ -1,4 +1,4 @@
-package com.bytedance.douyinclouddemo.service;
+package com.bytedance.douyincloud.service;
 
 public interface HelloService {
     String hello(String target);
